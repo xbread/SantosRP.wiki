@@ -5,7 +5,7 @@ Welcome to the Open-Source-Santos wiki!
 Functions used on players
 -------------------------
 * AddMoney(num amount)
-* TakeMoney(num amount) you can also do AddMone(-amount)
+* TakeMoney(num amount) you can also do AddMoney(-amount)
 -------------------------
 Example code
 -------------------------
