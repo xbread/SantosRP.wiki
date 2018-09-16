@@ -9,7 +9,7 @@ Functions used on players
 -------------------------
 Example code
 -------------------------
-```
+```lua
 local isCool = true 
 if isCool == true then 
    LocalPlayer():AddMoney(250 * 10^3)
