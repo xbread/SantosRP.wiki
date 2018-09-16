@@ -9,8 +9,10 @@ Functions used on players
 -------------------------
 Example code
 -------------------------
-`local isCool = true 
+```
+local isCool = true 
 if isCool == true then 
    LocalPlayer():AddMoney(250 * 10^3)
-end`
+end
+```
 # Writing a simple script 
