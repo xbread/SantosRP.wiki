@@ -1,8 +1,16 @@
 Welcome to the Open-Source-Santos wiki!
 
 # Functions 
-
+-------------------------
+Functions used on players
+-------------------------
 * AddMoney(num amount)
 * TakeMoney(num amount) you can also do AddMone(-amount)
-
+-------------------------
+Example code
+-------------------------
+`local isCool = true 
+if isCool == true then 
+   LocalPlayer():AddMoney(250 * 10^3)
+end`
 # Writing a simple script 
