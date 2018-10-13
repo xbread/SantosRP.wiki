@@ -23,3 +23,9 @@ end
 ```
 # Writing a simple script 
 This is going to be used on a simple entity. You can see how to make an entity [here](https://www.youtube.com/watch?v=uE5A4AwwIK8)
+
+```lua 
+ENT:Use(pPlayer)
+  pPlayer:AddMoney(-4000) -- this will take $4000 from the player when they use the entity omg wow so easy 💃 
+end
+```
