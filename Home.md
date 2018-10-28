@@ -18,7 +18,7 @@ end
 local pPlayer = LocalPlayer()
 local giveMoney = pPlayer:AddMoney(250 * 10 ^ 3) 
 if isCool == true then 
-   giveMoney()
+   -- now write some awesome codenz in here
 end 
 ```
 # Writing a simple script 
