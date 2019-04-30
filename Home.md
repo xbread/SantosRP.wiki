@@ -24,6 +24,6 @@ ENT:Use(pPlayer)
 end
 ```
 # Making a VIP only house.
-Step 1) Find the house / building that you want to use in your map/mapname/properties folder
-Step 2) Add Prop.VIP = true
-Step 3) Profit?!?!?!?!
+* Step 1) Find the house / building that you want to use in your map/mapname/properties folder
+* Step 2) Add Prop.VIP = true
+* Step 3) Profit?!?!?!?!
