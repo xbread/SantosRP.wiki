@@ -11,7 +11,7 @@ TakeMoney(int amount)
 * MakeItemBox(owner, vec_pos, angles, tbl_items) 
 ## EXAMPLE CODE
 ***
-
+# MakeItemBox
  ```
 local items = {
     ["AK-47"] = 15,
