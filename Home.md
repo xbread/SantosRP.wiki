@@ -19,4 +19,10 @@ local items = {
 }
 GAMEMODE.Inv:MakeItemBox(pPlayer, pPlayer:GetPos() +Vector(0, 0, 2), Angle(0, 0, 0), items)
 ```
+# Add & Take Money
+```
+local pPlayer = LocalPlayer()
+pPlayer:TakeMoney(5000) 
+pPlayer:AddMoney(5000)
+```
  
