@@ -1,7 +1,7 @@
 # Money
 AddMoney(int amount) 
 TakeMoney(int amount)
-# Inventory (GAMEMODE:INVENTORY()
+# Inventory (GAMEMODE.Inv)
 * PlayerHasItem(player, item, amount)
 * GetPlayerItemAmount(player, item) 
 * GivePlayerItem(player, item, amount) 
