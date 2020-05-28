@@ -10,7 +10,7 @@ TakeMoney(int amount)
 * PlayerDropItem(player, item, int amount, bool_no_owner)
 * MakeItemBox(owner, vec_pos, angles, tbl_items) 
 ## EXAMPLE CODE
-***
+ 
 # MakeItemBox
  ```
 local items = {
@@ -19,4 +19,4 @@ local items = {
 }
 GAMEMODE.Inv:MakeItemBox(pPlayer, pPlayer:GetPos() +Vector(0, 0, 2), Angle(0, 0, 0), items)
 ```
-***
+ 
