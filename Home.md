@@ -9,9 +9,13 @@ TakeMoney(int amount)
 * MakeItemDrop(player_owner, item, amount, bool_no_owner)
 * PlayerDropItem(player, item, int amount, bool_no_owner)
 * MakeItemBox(owner, vec_pos, angles, tbl_items) 
-* ```local items = {
+## EXAMPLE CODE
+***
+
+ ```local items = {
     ["AK-47"] = 15,
     ["Lockpick"] = 10,
 }
 GAMEMODE.Inv:MakeItemBox(pPlayer, pPlayer:GetPos() +Vector(0, 0, 2), Angle(0, 0, 0), items)
 ```
+***
