@@ -12,7 +12,8 @@ TakeMoney(int amount)
 ## EXAMPLE CODE
 ***
 
- ```local items = {
+ ```
+local items = {
     ["AK-47"] = 15,
     ["Lockpick"] = 10,
 }
