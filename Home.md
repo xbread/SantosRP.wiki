@@ -12,7 +12,7 @@ TakeMoney(int amount)
 ## EXAMPLE CODE
  
 # MakeItemBox
- ```
+ ```lua
 local items = {
     ["AK-47"] = 15,
     ["Lockpick"] = 10,
@@ -20,7 +20,7 @@ local items = {
 GAMEMODE.Inv:MakeItemBox(pPlayer, pPlayer:GetPos() +Vector(0, 0, 2), Angle(0, 0, 0), items)
 ```
 # Add & Take Money
-```
+```lua
 local pPlayer = LocalPlayer()
 pPlayer:TakeMoney(5000) 
 pPlayer:AddMoney(5000)
