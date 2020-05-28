@@ -1,1 +1,18 @@
-11
+# WIKI - Inventory 
+ **Dont forget to add GAMEMODE.Inv**
+* PlayerHasItem(player, item, amount)
+* GetPlayerItemAmount(player, item) 
+* GivePlayerItem(player, item, amount) 
+* TakePlayerItem(player, item, amount)
+* MakeItemDrop(player_owner, item, amount, bool_no_owner)
+* PlayerDropItem(player, item, int amount, bool_no_owner)
+* MakeItemBox(owner, vec_pos, angles, tbl_items) 
+
+### Example Code
+ ```lua
+local items = {
+    ["AK-47"] = 15,
+    ["Lockpick"] = 10,
+}
+GAMEMODE.Inv:MakeItemBox(pPlayer, pPlayer:GetPos() +Vector(0, 0, 2), Angle(0, 0, 0), items)
+```
