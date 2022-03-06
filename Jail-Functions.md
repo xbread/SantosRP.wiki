@@ -1,5 +1,4 @@
 # WIKI - Jail 
-### Don't forget to add GAMEMODE.Jail
-- SendPlayerToJail(player)
-- IsPlayerInJail(player)
-- PlayerHasWarrant(player) 
+- GAMEMODE.Jail:SendPlayerToJail(player)
+- GAMEMODE.Jail:IsPlayerInJail(player)
+- GAMEMODE.Jail:PlayerHasWarrant(player) 
